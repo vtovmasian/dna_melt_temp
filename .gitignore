@@ -17,3 +17,4 @@ Miniforge3-MacOSX-arm64.sh
 trained_models/
 Artifacts/
 fasta_corpora/
+*.txt
